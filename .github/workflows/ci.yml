@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   test:
-    uses: SignalK/signalk-server/.github/workflows/plugin-ci.yml@9a5759f8b05c0906febf82d4fee5802b815d3253 # master
+    uses: SignalK/signalk-server/.github/workflows/plugin-ci.yml@e6a2bbf62bca603ff38dae8bf8956f588877f5b0 # master
     with:
       enable-signalk-integration: true
       format-check-command: npm run ci-lint
